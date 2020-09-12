@@ -88,3 +88,4 @@
 ## 2020-09
 * [2020-09-07/717028d4](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-09-07/717028d4)
 * [2020-09-09/96237bce](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-09-09/96237bce)
+* [2020-09-12/b43eb398](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-09-12/b43eb398)
