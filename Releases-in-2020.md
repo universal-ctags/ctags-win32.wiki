@@ -91,3 +91,4 @@
 * [2020-09-12/b43eb398](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-09-12/b43eb398)
 * [2020-09-14/b599093f](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-09-14/b599093f)
 * [2020-09-15/23d50b5d](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-09-15/23d50b5d)
+* [2020-09-21/86bdb84c](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-09-21/86bdb84c)
