@@ -101,5 +101,8 @@
 * [2020-10-20/p5.9.20201018.0-4-g663bfb1c](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-10-20/p5.9.20201018.0-4-g663bfb1c)
 * [2020-10-23/p5.9.20201018.0-10-g68d04789](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-10-23/p5.9.20201018.0-10-g68d04789)
 * [p5.9.20201025.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p5.9.20201025.0)
+* [2020-10-26/p5.9.20201025.0-2-g5d000b1a](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-10-26/p5.9.20201025.0-2-g5d000b1a)
+* [2020-10-28/p5.9.20201025.0-10-g8b4a13c0](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-10-28/p5.9.20201025.0-10-g8b4a13c0)
+* [2020-10-30/p5.9.20201025.0-31-g6222334c](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-10-30/p5.9.20201025.0-31-g6222334c)
 ## 2020-11
 * [p5.9.20201101.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p5.9.20201101.0)
