@@ -108,3 +108,4 @@
 * [p5.9.20201101.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p5.9.20201101.0)
 * [2020-11-04/p5.9.20201101.0-6-g69af98ed](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-11-04/p5.9.20201101.0-6-g69af98ed)
 * [p5.9.20201108.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p5.9.20201108.0)
+* [2020-11-09/p5.9.20201108.0-3-g97c3b917](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-11-09/p5.9.20201108.0-3-g97c3b917)
