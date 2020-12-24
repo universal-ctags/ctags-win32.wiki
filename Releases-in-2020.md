@@ -139,3 +139,4 @@
 * [p5.9.20201220.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p5.9.20201220.0)
 * [2020-12-21/p5.9.20201220.0-2-g4acbc71a](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-12-21/p5.9.20201220.0-2-g4acbc71a)
 * [2020-12-22/p5.9.20201220.0-8-g165f7e38](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-12-22/p5.9.20201220.0-8-g165f7e38)
+* [2020-12-24/p5.9.20201220.0-14-gbc9a0f87](https://github.com/universal-ctags/ctags-win32/releases/tag/2020-12-24/p5.9.20201220.0-14-gbc9a0f87)
