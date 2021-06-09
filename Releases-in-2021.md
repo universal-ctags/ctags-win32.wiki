@@ -80,3 +80,4 @@
 * [2021-06-04/p5.9.20210530.0-13-g92b49e2e](https://github.com/universal-ctags/ctags-win32/releases/tag/2021-06-04/p5.9.20210530.0-13-g92b49e2e)
 * [p5.9.20210606.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p5.9.20210606.0)
 * [2021-06-08/p5.9.20210606.0-1-gcab98283](https://github.com/universal-ctags/ctags-win32/releases/tag/2021-06-08/p5.9.20210606.0-1-gcab98283)
+* [2021-06-09/p5.9.20210606.0-4-gf7dce57f](https://github.com/universal-ctags/ctags-win32/releases/tag/2021-06-09/p5.9.20210606.0-4-gf7dce57f)
