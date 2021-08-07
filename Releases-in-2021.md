@@ -103,3 +103,4 @@
 * [2021-07-30/p5.9.20210725.0-7-g6544786c](https://github.com/universal-ctags/ctags-win32/releases/tag/2021-07-30/p5.9.20210725.0-7-g6544786c)
 ## 2021-08
 * [p5.9.20210801.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p5.9.20210801.0)
+* [2021-08-07/p5.9.20210801.0-7-g4219d214](https://github.com/universal-ctags/ctags-win32/releases/tag/2021-08-07/p5.9.20210801.0-7-g4219d214)
