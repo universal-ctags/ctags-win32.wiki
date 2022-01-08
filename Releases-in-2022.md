@@ -1,0 +1,2 @@
+## 2022-01
+* [2022-01-08/p5.9.20220102.0-70-g1fad8423](https://github.com/universal-ctags/ctags-win32/releases/tag/2022-01-08/p5.9.20220102.0-70-g1fad8423)
