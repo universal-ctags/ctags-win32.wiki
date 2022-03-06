@@ -17,3 +17,4 @@
 * [2022-02-23/p5.9.20220220.0-2-g32b8e90a](https://github.com/universal-ctags/ctags-win32/releases/tag/2022-02-23/p5.9.20220220.0-2-g32b8e90a)
 ## 2022-03
 * [2022-03-02/p5.9.20220227.0-6-g37a4b360](https://github.com/universal-ctags/ctags-win32/releases/tag/2022-03-02/p5.9.20220227.0-6-g37a4b360)
+* [p5.9.20220306.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p5.9.20220306.0)
