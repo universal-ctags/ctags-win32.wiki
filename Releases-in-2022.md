@@ -77,3 +77,4 @@
 * [2022-06-29/p5.9.20220626.0-13-g787811b](https://github.com/universal-ctags/ctags-win32/releases/tag/2022-06-29/p5.9.20220626.0-13-g787811b)
 ## 2022-07
 * [p5.9.20220703.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p5.9.20220703.0)
+* [2022-07-04/p5.9.20220703.0-3-g33a926c](https://github.com/universal-ctags/ctags-win32/releases/tag/2022-07-04/p5.9.20220703.0-3-g33a926c)
