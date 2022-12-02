@@ -147,3 +147,4 @@
 * [2022-11-29/p5.9.20221127.0-21-g4099472](https://github.com/universal-ctags/ctags-win32/releases/tag/2022-11-29/p5.9.20221127.0-21-g4099472)
 ## 2022-12
 * [2022-12-01/p5.9.20221127.0-35-g2cb65d3](https://github.com/universal-ctags/ctags-win32/releases/tag/2022-12-01/p5.9.20221127.0-35-g2cb65d3)
+* [2022-12-02/p5.9.20221127.0-37-g318e691](https://github.com/universal-ctags/ctags-win32/releases/tag/2022-12-02/p5.9.20221127.0-37-g318e691)
