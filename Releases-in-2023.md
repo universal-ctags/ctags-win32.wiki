@@ -19,3 +19,4 @@
 ## 2023-03
 * [2023-03-01/p6.0.20230219.0-1-g7c84355](https://github.com/universal-ctags/ctags-win32/releases/tag/2023-03-01/p6.0.20230219.0-1-g7c84355)
 * [p6.0.20230305.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.0.20230305.0)
+* [2023-03-06/p6.0.20230305.0-1-gbd568be](https://github.com/universal-ctags/ctags-win32/releases/tag/2023-03-06/p6.0.20230305.0-1-gbd568be)
