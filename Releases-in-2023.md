@@ -36,3 +36,4 @@
 * [2023-03-29/p6.0.20230326.0-17-g95f44c5](https://github.com/universal-ctags/ctags-win32/releases/tag/2023-03-29/p6.0.20230326.0-17-g95f44c5)
 ## 2023-04
 * [2023-04-01/p6.0.20230326.0-19-gc2cb0d1](https://github.com/universal-ctags/ctags-win32/releases/tag/2023-04-01/p6.0.20230326.0-19-gc2cb0d1)
+* [p6.0.20230402.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.0.20230402.0)
