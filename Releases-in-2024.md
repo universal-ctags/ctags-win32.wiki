@@ -8,3 +8,4 @@
 * [2024-01-18/p6.1.20240114.0-16-g94d7724](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-01-18/p6.1.20240114.0-16-g94d7724)
 * [2024-01-19/p6.1.20240114.0-18-g20c969b](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-01-19/p6.1.20240114.0-18-g20c969b)
 * [p6.1.20240121.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20240121.0)
+* [2024-01-23/p6.1.20240121.0-2-ga14ae7a](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-01-23/p6.1.20240121.0-2-ga14ae7a)
