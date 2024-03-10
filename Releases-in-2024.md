@@ -28,3 +28,4 @@
 * [p6.1.20240303.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20240303.0)
 * [2024-03-08/p6.1.20240303.0-1-g45f200c](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-03-08/p6.1.20240303.0-1-g45f200c)
 * [2024-03-09/p6.1.20240303.0-3-g38fd8e3](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-03-09/p6.1.20240303.0-3-g38fd8e3)
+* [p6.1.20240310.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20240310.0)
