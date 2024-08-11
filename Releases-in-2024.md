@@ -83,3 +83,4 @@
 * [2024-08-03/p6.1.20240728.0-13-ga9e213c](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-08-03/p6.1.20240728.0-13-ga9e213c)
 * [p6.1.20240804.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20240804.0)
 * [2024-08-09/p6.1.20240804.0-6-g030eca1](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-08-09/p6.1.20240804.0-6-g030eca1)
+* [p6.1.20240811.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20240811.0)
