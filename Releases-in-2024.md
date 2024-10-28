@@ -107,3 +107,4 @@
 * [p6.1.20241006.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20241006.0)
 * [2024-10-26/p6.1.20241006.0-8-gbd0235c](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-10-26/p6.1.20241006.0-8-gbd0235c)
 * [p6.1.20241027.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20241027.0)
+* [2024-10-28/p6.1.20241027.0-4-gde111c5](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-10-28/p6.1.20241027.0-4-gde111c5)
