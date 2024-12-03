@@ -123,3 +123,4 @@
 ## 2024-12
 * [p6.1.20241201.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20241201.0)
 * [2024-12-02/p6.1.20241201.0-1-g270e9bd](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-12-02/p6.1.20241201.0-1-g270e9bd)
+* [2024-12-03/p6.1.20241201.0-8-gdc0e4ad](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-12-03/p6.1.20241201.0-8-gdc0e4ad)
