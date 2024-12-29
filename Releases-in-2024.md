@@ -134,3 +134,4 @@
 * [2024-12-20/p6.1.20241215.0-9-g43ca055](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-12-20/p6.1.20241215.0-9-g43ca055)
 * [p6.1.20241222.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20241222.0)
 * [2024-12-24/p6.1.20241222.0-13-ga484466](https://github.com/universal-ctags/ctags-win32/releases/tag/2024-12-24/p6.1.20241222.0-13-ga484466)
+* [p6.1.20241229.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20241229.0)
