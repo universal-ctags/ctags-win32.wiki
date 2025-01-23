@@ -10,3 +10,4 @@
 * [2025-01-18/p6.1.20250112.0-8-ge2308b0](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-01-18/p6.1.20250112.0-8-ge2308b0)
 * [p6.1.20250119.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20250119.0)
 * [2025-01-22/p6.1.20250119.0-5-gf5d1b76](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-01-22/p6.1.20250119.0-5-gf5d1b76)
+* [2025-01-23/p6.1.20250119.0-7-g7171fc2](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-01-23/p6.1.20250119.0-7-g7171fc2)
