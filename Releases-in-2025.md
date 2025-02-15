@@ -17,3 +17,4 @@
 * [2025-01-30/p6.1.20250126.0-6-gba8960c](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-01-30/p6.1.20250126.0-6-gba8960c)
 ## 2025-02
 * [p6.1.20250202.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20250202.0)
+* [2025-02-15/p6.1.20250202.0-4-gc8b8337](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-02-15/p6.1.20250202.0-4-gc8b8337)
