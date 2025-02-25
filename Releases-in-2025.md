@@ -23,3 +23,4 @@
 * [2025-02-18/p6.1.20250216.0-10-ge7db33b](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-02-18/p6.1.20250216.0-10-ge7db33b)
 * [p6.1.20250223.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20250223.0)
 * [2025-02-24/p6.1.20250223.0-22-g3e21c2f](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-02-24/p6.1.20250223.0-22-g3e21c2f)
+* [2025-02-25/p6.1.20250223.0-24-gf272e5c](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-02-25/p6.1.20250223.0-24-gf272e5c)
