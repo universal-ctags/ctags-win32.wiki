@@ -61,3 +61,4 @@
 * [2025-05-24/p6.1.20250518.0-7-g7dbc4db](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-05-24/p6.1.20250518.0-7-g7dbc4db)
 * [p6.1.20250525.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.1.20250525.0)
 * [2025-05-28/p6.1.20250525.0-2-gaafc653](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-05-28/p6.1.20250525.0-2-gaafc653)
+* [2025-05-29/p6.1.20250525.0-6-gc9f21fe](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-05-29/p6.1.20250525.0-6-gc9f21fe)
