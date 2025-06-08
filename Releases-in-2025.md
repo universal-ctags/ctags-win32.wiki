@@ -66,3 +66,4 @@
 ## 2025-06
 * [2025-06-01/p6.1.20250601.0-3-g23f8d2f](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-06-01/p6.1.20250601.0-3-g23f8d2f)
 * [2025-06-02/v6.2.0-11-gc06d333](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-06-02/v6.2.0-11-gc06d333)
+* [p6.2.20250608.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.2.20250608.0)
