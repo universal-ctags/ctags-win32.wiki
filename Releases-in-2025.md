@@ -94,3 +94,4 @@
 * [p6.2.20250928.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.2.20250928.0)
 ## 2025-10
 * [2025-10-01/p6.2.20250928.0-2-gefa0c25](https://github.com/universal-ctags/ctags-win32/releases/tag/2025-10-01/p6.2.20250928.0-2-gefa0c25)
+* [p6.2.20251005.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.2.20251005.0)
