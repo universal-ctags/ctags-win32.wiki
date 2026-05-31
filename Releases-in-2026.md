@@ -41,3 +41,4 @@
 * [p6.2.20260524.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.2.20260524.0)
 * [2026-05-26/p6.2.20260524.0-2-g7d8bd75](https://github.com/universal-ctags/ctags-win32/releases/tag/2026-05-26/p6.2.20260524.0-2-g7d8bd75)
 * [2026-05-29/p6.2.20260524.0-4-g5a1b5c5](https://github.com/universal-ctags/ctags-win32/releases/tag/2026-05-29/p6.2.20260524.0-4-g5a1b5c5)
+* [p6.2.20260531.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.2.20260531.0)
