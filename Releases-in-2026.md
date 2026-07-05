@@ -55,3 +55,4 @@
 * [p6.2.20260628.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.2.20260628.0)
 ## 2026-07
 * [2026-07-02/p6.2.20260628.0-1-g5437fa6](https://github.com/universal-ctags/ctags-win32/releases/tag/2026-07-02/p6.2.20260628.0-1-g5437fa6)
+* [p6.2.20260705.0](https://github.com/universal-ctags/ctags-win32/releases/tag/p6.2.20260705.0)
